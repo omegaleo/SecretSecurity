@@ -1,0 +1,5 @@
+# development environment
+
+DATABASE_URL=postgres://user:password@localhost:5432/db
+API_KEY=replace_this_value
+SECRET_TOKEN=example_only_but_long_enough_1234567890

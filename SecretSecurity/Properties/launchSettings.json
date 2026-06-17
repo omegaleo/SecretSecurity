@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "SecretSecurity": {
+      "commandName": "Project",
+      "commandLineArgs": "scan"
+    }
+  }
+}

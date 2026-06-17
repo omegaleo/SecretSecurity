@@ -1,0 +1,4 @@
+
+User login failed
+Auth token received: abcdef1234567890abcdef1234567890abcdef
+Request processed successfully

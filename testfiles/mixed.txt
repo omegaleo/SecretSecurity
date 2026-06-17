@@ -1,0 +1,9 @@
+This file contains notes about API keys and tokens.
+
+DO NOT COMMIT REAL VALUES.
+
+Example:
+API_KEY=example_value_1234567890
+
+Actual production key:
+ghp_ABCDEF1234567890ABCDEF1234567890AB
