@@ -47,6 +47,8 @@ jobs:
       - name: NuGet login (OIDC trusted publishing)
         uses: NuGet/login@v1
         id: nuget-login
+        with:
+          user: omegaleo
 
       - name: Push to NuGet.org
         run: >
