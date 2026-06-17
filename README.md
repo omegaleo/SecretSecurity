@@ -24,7 +24,7 @@ Dev-safe connections (localhost, 127.0.0.1, integrated security) are automatical
 Requires [.NET 10 SDK](https://dotnet.microsoft.com/download) or later.
 
 ```bash
-dotnet tool install --global SecretSecurity --add-source https://nuget.pkg.github.com/omegaleo/index.json
+dotnet tool install --global SecretSecurity
 ```
 
 ## Usage
